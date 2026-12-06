@@ -907,6 +907,18 @@ public final class LineageSettings {
                 sBooleanValidator;
 
         /**
+         * Whether the refresh rate chosen by the user overrides the limit that battery saver
+         * puts on it.
+         * 0 = battery saver limits the refresh rate, 1 = user choice wins
+         */
+        public static final String REFRESH_RATE_OVERRIDE_POWER_SAVE =
+                "refresh_rate_override_power_save";
+
+        /** @hide */
+        public static final Validator REFRESH_RATE_OVERRIDE_POWER_SAVE_VALIDATOR =
+                sBooleanValidator;
+
+        /**
          * Whether to enable system profiles feature
          * 0 = off, 1 = on
          */
@@ -2135,6 +2147,8 @@ public final class LineageSettings {
                     HIGH_TOUCH_POLLING_RATE_ENABLE_VALIDATOR);
             VALIDATORS.put(HIGH_TOUCH_SENSITIVITY_ENABLE,
                     HIGH_TOUCH_SENSITIVITY_ENABLE_VALIDATOR);
+            VALIDATORS.put(REFRESH_RATE_OVERRIDE_POWER_SAVE,
+                    REFRESH_RATE_OVERRIDE_POWER_SAVE_VALIDATOR);
             VALIDATORS.put(SYSTEM_PROFILES_ENABLED, SYSTEM_PROFILES_ENABLED_VALIDATOR);
             VALIDATORS.put(STATUS_BAR_CLOCK, STATUS_BAR_CLOCK_VALIDATOR);
             VALIDATORS.put(STATUS_BAR_CLOCK_AUTO_HIDE, STATUS_BAR_CLOCK_AUTO_HIDE_VALIDATOR);
